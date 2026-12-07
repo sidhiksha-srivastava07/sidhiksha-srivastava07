@@ -18,4 +18,4 @@ I'm an aspiring **Cybersecurity & AI Researcher** passionate about understanding
 
 📫 **Connect with me:** 
 [LinkedIn](https://www.linkedin.com/in/sidhiksha-srivastava-65a135409/)
-[Email ID](sidhikshasrivastava@gmail.com)
+Email ID: sidhikshasrivastava@gmail.com
