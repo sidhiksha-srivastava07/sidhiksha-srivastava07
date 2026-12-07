@@ -14,7 +14,7 @@ I'm an aspiring **Cybersecurity & AI Researcher** passionate about understanding
 - Certifications in **AI, ML & Data Science** (IIT Kanpur & IIT Madras) and **Generative AI** (Outskill)
 
 📂 **Currently Documenting:**
-- Check out my pinned [`cybersecurity-learning`](https://github.com) repository for my lab notes, scripts, and walkthroughs.
+- Check out my pinned [`cybersecurity-learning`](https://github.com/sidhiksha-srivastava07/cybersecurity-learning) repository for my lab notes, scripts, and walkthroughs.
 
 📫 **Connect with me:** 
 [LinkedIn](https://www.linkedin.com/in/sidhiksha-srivastava-65a135409/)
