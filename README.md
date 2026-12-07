@@ -17,5 +17,5 @@ I'm an aspiring **Cybersecurity & AI Researcher** passionate about understanding
 - Check out my pinned [`cybersecurity-learning`](https://github.com) repository for my lab notes, scripts, and walkthroughs.
 
 📫 **Connect with me:** 
-[LinkedIn](https://linkedin.com)
+[LinkedIn](https://www.linkedin.com/in/sidhiksha-srivastava-65a135409/)
 [Email ID](sidhikshasrivastava@gmail.com)
